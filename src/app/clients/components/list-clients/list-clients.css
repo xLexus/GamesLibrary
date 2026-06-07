@@ -1,0 +1,8 @@
+.paginator {
+  padding-right: 40px;
+}
+
+.position {
+  display: flex;
+  flex-direction: column;
+}

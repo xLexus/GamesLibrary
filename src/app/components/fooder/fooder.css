@@ -1,0 +1,10 @@
+:host {
+  display: block;
+  text-align: center;
+  padding: 10px;
+  background: #eaeaea;
+  /* opcional */
+  width: 100%;
+  margin-top: auto;
+  /* empuja al final */
+}

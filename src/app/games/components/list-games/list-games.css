@@ -1,0 +1,85 @@
+/* Contenedor principal */
+:host {
+  display: block;
+  padding: 24px;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+/* Título */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 24px;
+  text-align: center;
+  color: #333;
+}
+
+/* Grid para organizar las tarjetas */
+ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+/* Estilo de cada tarjeta */
+li {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Imagen del juego */
+li img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  object-fit: cover;
+}
+
+/* Título del juego */
+li h2 {
+  font-size: 1.4rem;
+  margin: 0 0 8px;
+  color: #2c3e50;
+  text-align: center;
+}
+
+/* Texto descriptivo */
+li p {
+  font-size: 0.95rem;
+  margin: 4px 0;
+  color: #555;
+  text-align: center;
+}
+
+/* Link del juego */
+li a {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 16px;
+  background: #3498db;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+li a:hover {
+  background: #217dbb;
+}

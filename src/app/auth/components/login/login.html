@@ -1,0 +1,38 @@
+<div class="login-container">
+  <!--LOGO-->
+  <div class="logo">
+    <mat-icon svgIcon="logo"></mat-icon>
+  </div>
+  <!--FORMULARIO-->
+  <form>
+    <!--CEDULA-->
+    <strong class="text">Número de Cédula</strong>
+    <mat-form-field appearance="outline" class="full-width">
+      <input matInput placeholder="Ingrese el número de cédula">
+    </mat-form-field>
+
+    <app-inputpropio label="Número de Cédula" placeholder="Ingrese el número de cédula" name="cedula" type="text">
+
+    </app-inputpropio>
+    <app-inputpropio label="Contraseña" placeholder="Ingrese sun contraseña" name="password" type="password">
+
+    </app-inputpropio>
+    <!--CONTRASEÑA-->
+    <strong class="text">Contraseña</strong>
+    <mat-form-field appearance="outline" class="full-width">
+      <input matInput type="password" placeholder="Ingrese la contraseña">
+    </mat-form-field>
+
+    <!--OLVIDASTE TU CONTRASEÑA-->
+    <div class="forgot-password">
+      <a>¿Olvidaste tu contraseña?</a>
+    </div>
+
+    <!--BOTON INICIAR SESION-->
+    <button mat-raised-button color="primary" class="btn-login">
+      Iniciar Sesión
+    </button>
+
+    <app-button label="Inciar Sesion" type="filled"></app-button>
+  </form>
+</div>

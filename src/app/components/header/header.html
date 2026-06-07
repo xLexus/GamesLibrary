@@ -1,0 +1,32 @@
+<div class="login-container">
+  <!-- Logo -->
+  <div class="logo">
+    <mat-icon></mat-icon>
+
+  </div>
+  <!-- Formulario -->
+  <form>
+    <!-- Número de cédula -->
+    <label class="text" for="cedula">Número de Cédula</label>
+    <p class="text">Número de Cédula</p>
+    <mat-form-field appearance="outline" class="full-width">
+      <input matInput placeholder="Ingrese la cédula" />
+    </mat-form-field>
+
+    <!-- Contraseña -->
+    <p class="text">Contraseña</p>
+    <mat-form-field appearance="outline" class="full-width" style="margin-top: 16px;">
+      <input matInput type="password" placeholder="Ingrese la clave" />
+    </mat-form-field>
+
+    <!-- Olvidaste tu contraseña -->
+    <div class="forgot-password">
+      <a href="#" style="color: #003a7c; text-decoration: none;">¿Olvidaste tu contraseña?</a>
+    </div>
+
+    <!-- Botón Iniciar Sesión -->
+    <button mat-raised-button color="primary" class="btn-login" style="margin-top: 24px; width: 100%;">
+      Iniciar Sesión
+    </button>
+  </form>
+</div>

@@ -1,0 +1,17 @@
+<app-container>
+  <h1>🎮 Lista de Juegos</h1>
+  <ul>
+    <li *ngFor="let game of games; let i = index" style="margin-bottom: 24px; list-style: none;">
+      <img [src]="game.thumbnail" [alt]="game.title" width="300" style="border-radius: 8px;" />
+      <h2 (click)="verDetalles($event, game)"> {{ game.title }} </h2>
+      <p><strong>Género:</strong> {{ game.genre }}</p>
+      <p><strong>Plataforma:</strong> {{ game.platform }}</p>
+      <p><strong>Descripción:</strong> {{ game.short_description }}</p>
+      <p><strong>Desarrollador:</strong> {{ game.developer }}</p>
+      <p><strong>Publicado por:</strong> {{ game.publisher }}</p>
+      <p><strong>Fecha de lanzamiento:</strong> {{ game.release_date }}</p>
+      <a [href]="game.game_url" target="_blank" style="color: blue;">🔗 Jugar ahora</a>
+      <hr />
+    </li>
+  </ul>
+</app-container>
